@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="generator" content="archify 3.0.1">
   <meta name="archify-reader-contract" content="declared-wide-v1">
-  <title>公基学习系统 · 600 页笔记到刷题应用的生产管线</title>
+  <title>公基学习系统 · 600 页笔记到间隔复习</title>
   <script>
     // Resolve the theme before first paint so light-preference users don't
     // see a dark flash. The toolbar script below re-applies with UI state.
@@ -26,7 +26,7 @@
           try { theme = localStorage.getItem('archify-theme'); } catch (_) {}
         }
         if (theme !== 'light' && theme !== 'dark') {
-          theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          theme = 'dark';
         }
         document.documentElement.setAttribute('data-theme', theme);
       } catch (_) {}
@@ -4978,7 +4978,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
            data-preset-badge-blueprint="蓝图 / 修订 01"
            data-preset-badge-editorial="编辑风格 / 现场笔记">
         <div class="pulse-dot"></div>
-        <h1>公基学习系统 · 600 页笔记到刷题应用的生产管线</h1>
+        <h1>公基学习系统 · 600 页笔记到间隔复习</h1>
       </div>
     </div>
 
@@ -4987,8 +4987,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <!-- Main Diagram -->
     <div class="diagram-container" data-detail-level="read"
          data-preset-badge-editorial-plate="ARCHIFY / 图版 04">
-      <svg viewBox="0 0 1080 694" role="img" lang="zh-CN" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="signal-flow" data-quality-profile="showcase">
-        <title id="archify-diagram-title">公基学习系统 · 600 页笔记到刷题应用的生产管线</title>
+      <svg viewBox="0 0 1080 696" role="img" lang="zh-CN" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="signal-flow" data-quality-profile="showcase">
+        <title id="archify-diagram-title">公基学习系统 · 600 页笔记到间隔复习</title>
         <desc id="archify-diagram-description">由 Archify 生成的数据流图。</desc>
         <!-- Definitions -->
         <defs>
@@ -5013,197 +5013,213 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <rect width="100%" height="100%" fill="url(#grid)" />
 
         <!-- Data Stages -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="0" x="16" y="46" width="168" height="574" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="100" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">01 / 源资料</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="0" x="16" y="46" width="168" height="576" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="100" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">01 / 源头</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="1" x="231" y="46" width="168" height="574" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="315" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">02 / 渲染</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="1" x="231" y="46" width="168" height="576" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="315" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">02 / 渲染与转写</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="2" x="446" y="46" width="168" height="574" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="530" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">03 / AI 提取</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="2" x="446" y="46" width="168" height="576" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="530" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">03 / 结构化与出题</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="3" x="661" y="46" width="168" height="574" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="745" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">04 / 质检出题</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="3" x="661" y="46" width="168" height="576" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="745" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">04 / 质检与放行</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="4" x="876" y="46" width="168" height="574" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="960" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">05 / 装配与学习端</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="4" x="876" y="46" width="168" height="576" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="960" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">05 / 数据包与应用</text>
 
         <!-- Flow paths -->
-        <path data-edge-from="pdfs" data-edge-to="render" data-edge-label="页级切分" data-edge-key="0" data-edge-id="page-split" data-composition-points="156,271;259,271" d="M 156 271 L 259 271" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="render" data-edge-to="ai_extract" data-edge-label="页图 + 文本层" data-edge-key="1" data-edge-id="page-assets" data-composition-points="371,271;474,271" d="M 371 271 L 474 271" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="ai_extract" data-edge-to="clean" data-edge-label="知识点树草稿" data-edge-key="2" data-edge-id="kp-draft" data-composition-points="586,271;637.5,271;637.5,157;689,157" d="M 586 271 L 637.5 271 L 637.5 157 L 689 157" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="clean" data-edge-to="gen_quiz" data-edge-label="清洗后知识点" data-edge-key="3" data-edge-id="quiz-req" data-composition-points="745,186;745,356" d="M 745 186 L 745 356" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="gen_quiz" data-edge-to="package" data-edge-label="4856 题" data-edge-key="4" data-edge-id="quiz-out" data-composition-points="801,385;852.5,385;852.5,157;904,157" d="M 801 385 L 852.5 385 L 852.5 157 L 904 157" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="package" data-edge-to="sqlite" data-edge-label="校验导入" data-edge-key="5" data-edge-id="data-package" data-composition-points="960,186;960,242" d="M 960 186 L 960 242" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="sqlite" data-edge-to="fsrs" data-edge-label="学习记录" data-edge-key="6" data-edge-id="study-log" data-composition-points="960,300;960,356" d="M 960 300 L 960 356" class="a-dashed" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
-        <path data-edge-from="fsrs" data-edge-to="ui" data-edge-label="调度出题" data-edge-key="7" data-edge-id="schedule" data-composition-points="960,414;960,470" d="M 960 414 L 960 470" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="pdf" data-edge-to="render" data-edge-label="600 页" data-edge-key="0" data-edge-id="pdf-render" data-composition-points="174,157;232.5,157" d="M 174 157 L 232.5 157" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="render" data-edge-to="vlm" data-edge-label="页图" data-edge-key="1" data-edge-id="render-vlm" data-composition-points="315,186;315,242" d="M 315 186 L 315 242" class="a-default" data-animate="edge" style="--step:1" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="vlm" data-edge-to="merge" data-edge-label="逐页 Markdown" data-edge-key="2" data-edge-id="vlm-merge" data-composition-points="397.5,271;422.5,271;422.5,157;447.5,157" d="M 397.5 271 L 422.5 271 L 422.5 157 L 447.5 157" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="merge" data-edge-to="kp" data-edge-label="结构化 parts" data-edge-key="3" data-edge-id="merge-kp" data-composition-points="530,186;530,242" d="M 530 186 L 530 242" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="kp" data-edge-to="gen" data-edge-label="KP 上下文" data-edge-key="4" data-edge-id="kp-gen" data-composition-points="530,300;530,356" d="M 530 300 L 530 356" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="gen" data-edge-to="verify" data-edge-label="题面 + cited_anchor" data-edge-key="5" data-edge-id="gen-verify" data-composition-points="612.5,385;637.5,385;637.5,157;662.5,157" d="M 612.5 385 L 637.5 385 L 637.5 157 L 662.5 157" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="verify" data-edge-to="gate" data-edge-label="active 4,763 题" data-edge-key="6" data-edge-id="verify-gate" data-composition-points="745,186;745,242" d="M 745 186 L 745 242" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="gate" data-edge-to="pkg" data-edge-label="exit 0 放行" data-edge-key="7" data-edge-id="gate-pkg" data-composition-points="827.5,271;852.5,271;852.5,157;877.5,157" d="M 827.5 271 L 852.5 271 L 852.5 157 L 877.5 157" class="a-default" data-animate="edge" style="--step:7" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="pkg" data-edge-to="app" data-edge-label="打包内嵌 · 首启导入" data-edge-key="8" data-edge-id="pkg-app" data-composition-points="960,186;960,242" d="M 960 186 L 960 242" class="a-emphasis" data-animate="edge" style="--step:8" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
 
         <!-- Nodes -->
-        <g id="node-pdfs" data-node-id="pdfs" data-node-label="9 册手工笔记" tabindex="0" role="button" aria-label="聚焦9 册手工笔记，约 600 页 PDF, 01 / 源资料" aria-pressed="false" data-node-kind="external" data-node-sublabel="约 600 页 PDF" data-node-context="01 / 源资料">
-          <title>9 册手工笔记 · 约 600 页 PDF · 01 / 源资料</title>
-          <rect x="44" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="44" y="242" width="112" height="58" rx="6" class="c-external" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(50 248) scale(0.6875)">
+        <g id="node-pdf" data-node-id="pdf" data-node-label="9 册手工笔记" tabindex="0" role="button" aria-label="聚焦9 册手工笔记，600 页 · 每册 sha256, 01 / 源头" aria-pressed="false" data-node-kind="external" data-node-sublabel="600 页 · 每册 sha256" data-node-context="01 / 源头">
+          <title>9 册手工笔记 · 600 页 · 每册 sha256 · 01 / 源头</title>
+          <rect x="26" y="128" width="148" height="58" rx="6" class="c-mask"/>
+          <rect x="26" y="128" width="148" height="58" rx="6" class="c-external" data-animate="node" style="--step:0" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(32 134) scale(0.6875)">
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="100" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">9 册手工笔记</text>
-          <text data-detail="context" x="100" y="279" class="t-muted" font-size="7" text-anchor="middle">约 600 页 PDF</text>
+          <text data-node-label="" data-detail-anchor="" x="100" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">9 册手工笔记</text>
+          <text data-detail="context" x="100" y="165" class="t-muted" font-size="7" text-anchor="middle">600 页 · 每册 sha256</text>
         </g>
 
-        <g id="node-render" data-node-id="render" data-node-label="渲染脚本" tabindex="0" role="button" aria-label="聚焦渲染脚本，文本层 + 页图 WebP, 02 / 渲染" aria-pressed="false" data-node-kind="backend" data-node-sublabel="文本层 + 页图 WebP" data-node-context="02 / 渲染">
-          <title>渲染脚本 · 文本层 + 页图 WebP · 02 / 渲染</title>
-          <rect x="259" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="259" y="242" width="112" height="58" rx="6" class="c-backend" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(265 248) scale(0.6875)">
+        <g id="node-render" data-node-id="render" data-node-label="渲染 01·02" tabindex="0" role="button" aria-label="聚焦渲染 01·02，PyMuPDF → 页图 + 文本层, 02 / 渲染与转写" aria-pressed="false" data-node-kind="backend" data-node-sublabel="PyMuPDF → 页图 + 文本层" data-node-context="02 / 渲染与转写">
+          <title>渲染 01·02 · PyMuPDF → 页图 + 文本层 · 02 / 渲染与转写</title>
+          <rect x="232.5" y="128" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="232.5" y="128" width="165" height="58" rx="6" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(238.5 134) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="315" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">渲染脚本</text>
-          <text data-detail="context" x="315" y="279" class="t-muted" font-size="7" text-anchor="middle">文本层 + 页图 WebP</text>
+          <text data-node-label="" data-detail-anchor="" x="315" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">渲染 01·02</text>
+          <text data-detail="context" x="315" y="165" class="t-muted" font-size="7" text-anchor="middle">PyMuPDF → 页图 + 文本层</text>
         </g>
 
-        <g id="node-ai_extract" data-node-id="ai_extract" data-node-label="AI 工作流提取" tabindex="0" role="button" aria-label="聚焦AI 工作流提取，236 视觉 + 364 文本档, 03 / AI 提取" aria-pressed="false" data-node-kind="backend" data-node-sublabel="236 视觉 + 364 文本档" data-node-context="03 / AI 提取">
-          <title>AI 工作流提取 · 236 视觉 + 364 文本档 · 03 / AI 提取</title>
-          <rect x="474" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="474" y="242" width="112" height="58" rx="6" class="c-backend" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(480 248) scale(0.6875)">
+        <g id="node-vlm" data-node-id="vlm" data-node-label="视觉 LLM 转写" tabindex="0" role="button" aria-label="聚焦视觉 LLM 转写，手写 / 图表 → Markdown, 02 / 渲染与转写" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="手写 / 图表 → Markdown" data-node-context="02 / 渲染与转写">
+          <title>视觉 LLM 转写 · 手写 / 图表 → Markdown · 02 / 渲染与转写</title>
+          <rect x="232.5" y="242" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="232.5" y="242" width="165" height="58" rx="6" class="c-cloud" data-animate="node" style="--step:2" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="cloud" class="semantic-sigil s-cloud" transform="translate(238.5 248) scale(0.6875)">
+            <path d="M4.3 12.5h7.3a2.4 2.4 0 0 0 .2-4.8 4 4 0 0 0-7.5-1.3A3.1 3.1 0 0 0 4.3 12.5Z"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="315" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">视觉 LLM 转写</text>
+          <text data-detail="context" x="315" y="279" class="t-muted" font-size="7" text-anchor="middle">手写 / 图表 → Markdown</text>
+        </g>
+
+        <g id="node-merge" data-node-id="merge" data-node-label="合并 04·05·08" tabindex="0" role="button" aria-label="聚焦合并 04·05·08，整册 md · 广告剥离, 03 / 结构化与出题" aria-pressed="false" data-node-kind="backend" data-node-sublabel="整册 md · 广告剥离" data-node-context="03 / 结构化与出题">
+          <title>合并 04·05·08 · 整册 md · 广告剥离 · 03 / 结构化与出题</title>
+          <rect x="447.5" y="128" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="447.5" y="128" width="165" height="58" rx="6" class="c-backend" data-animate="node" style="--step:3" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(453.5 134) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="532" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">AI 工作流提取</text>
-          <text data-detail="context" x="530" y="279" class="t-muted" font-size="7" text-anchor="middle">236 视觉 + 364 文本档</text>
+          <text data-node-label="" data-detail-anchor="" x="530" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">合并 04·05·08</text>
+          <text data-detail="context" x="530" y="165" class="t-muted" font-size="7" text-anchor="middle">整册 md · 广告剥离</text>
         </g>
 
-        <g id="node-clean" data-node-id="clean" data-node-label="清洗与 QC" tabindex="0" role="button" aria-label="聚焦清洗与 QC，广告 821→0, 04 / 质检出题" aria-pressed="false" data-node-kind="backend" data-node-sublabel="广告 821→0" data-node-context="04 / 质检出题">
-          <title>清洗与 QC · 广告 821→0 · 04 / 质检出题</title>
-          <rect x="689" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="689" y="128" width="112" height="58" rx="6" class="c-backend" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(695 134) scale(0.6875)">
+        <g id="node-kp" data-node-id="kp" data-node-label="知识点装配 05_5" tabindex="0" role="button" aria-label="聚焦知识点装配 05_5，去重 · 孤儿修复 · tree, 03 / 结构化与出题" aria-pressed="false" data-node-kind="backend" data-node-sublabel="去重 · 孤儿修复 · tree" data-node-tag="2,844 KP" data-node-context="03 / 结构化与出题">
+          <title>知识点装配 05_5 · 去重 · 孤儿修复 · tree · 03 / 结构化与出题 · 2,844 KP</title>
+          <rect x="447.5" y="242" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="447.5" y="242" width="165" height="58" rx="6" class="c-backend" data-animate="node" style="--step:4" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(453.5 248) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="745" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">清洗与 QC</text>
-          <text data-detail="context" x="745" y="165" class="t-muted" font-size="7" text-anchor="middle">广告 821→0</text>
+          <text data-node-label="" data-detail-anchor="" x="530" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">知识点装配 05_5</text>
+          <text data-detail="context" x="530" y="279" class="t-muted" font-size="7" text-anchor="middle">去重 · 孤儿修复 · tree</text>
+        <text data-detail="fine" x="530" y="289" class="t-backend" font-size="7" text-anchor="middle">2,844 KP</text>
         </g>
 
-        <g id="node-gen_quiz" data-node-id="gen_quiz" data-node-label="AI 三工序出题" tabindex="0" role="button" aria-label="聚焦AI 三工序出题，锚点 盲答 审题, 04 / 质检出题" aria-pressed="false" data-node-kind="backend" data-node-sublabel="锚点 盲答 审题" data-node-context="04 / 质检出题">
-          <title>AI 三工序出题 · 锚点 盲答 审题 · 04 / 质检出题</title>
-          <rect x="689" y="356" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="689" y="356" width="112" height="58" rx="6" class="c-backend" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(695 362) scale(0.6875)">
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+        <g id="node-gen" data-node-id="gen" data-node-label="出题 LLM" tabindex="0" role="button" aria-label="聚焦出题 LLM，依 KP 生成, 03 / 结构化与出题" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="依 KP 生成" data-node-tag="4,856 题" data-node-context="03 / 结构化与出题">
+          <title>出题 LLM · 依 KP 生成 · 03 / 结构化与出题 · 4,856 题</title>
+          <rect x="447.5" y="356" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="447.5" y="356" width="165" height="58" rx="6" class="c-cloud" data-animate="node" style="--step:5" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="cloud" class="semantic-sigil s-cloud" transform="translate(453.5 362) scale(0.6875)">
+            <path d="M4.3 12.5h7.3a2.4 2.4 0 0 0 .2-4.8 4 4 0 0 0-7.5-1.3A3.1 3.1 0 0 0 4.3 12.5Z"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="747" y="377" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">AI 三工序出题</text>
-          <text data-detail="context" x="745" y="393" class="t-muted" font-size="7" text-anchor="middle">锚点 盲答 审题</text>
+          <text data-node-label="" data-detail-anchor="" x="530" y="377" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">出题 LLM</text>
+          <text data-detail="context" x="530" y="393" class="t-muted" font-size="7" text-anchor="middle">依 KP 生成</text>
+        <text data-detail="fine" x="530" y="403" class="t-cloud" font-size="7" text-anchor="middle">4,856 题</text>
         </g>
 
-        <g id="node-package" data-node-id="package" data-node-label="数据装配" tabindex="0" role="button" aria-label="聚焦数据装配，sha256 manifest, 05 / 装配与学习端" aria-pressed="false" data-node-kind="database" data-node-sublabel="sha256 manifest" data-node-context="05 / 装配与学习端">
-          <title>数据装配 · sha256 manifest · 05 / 装配与学习端</title>
-          <rect x="904" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="904" y="128" width="112" height="58" rx="6" class="c-database" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(910 134) scale(0.6875)">
+        <g id="node-verify" data-node-id="verify" data-node-label="三道工序 07·17·18" tabindex="0" role="button" aria-label="聚焦三道工序 07·17·18，锚点 · 盲答 · 独立审题, 04 / 质检与放行" aria-pressed="false" data-node-kind="security" data-node-sublabel="锚点 · 盲答 · 独立审题" data-node-context="04 / 质检与放行">
+          <title>三道工序 07·17·18 · 锚点 · 盲答 · 独立审题 · 04 / 质检与放行</title>
+          <rect x="662.5" y="128" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="662.5" y="128" width="165" height="58" rx="6" class="c-security" data-animate="node" style="--step:6" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(668.5 134) scale(0.6875)">
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="745" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">三道工序 07·17·18</text>
+          <text data-detail="context" x="745" y="165" class="t-muted" font-size="7" text-anchor="middle">锚点 · 盲答 · 独立审题</text>
+        </g>
+
+        <g id="node-gate" data-node-id="gate" data-node-label="出口硬门 22" tabindex="0" role="button" aria-label="聚焦出口硬门 22，exit 0/1 · 返工链重扫, 04 / 质检与放行" aria-pressed="false" data-node-kind="security" data-node-sublabel="exit 0/1 · 返工链重扫" data-node-context="04 / 质检与放行">
+          <title>出口硬门 22 · exit 0/1 · 返工链重扫 · 04 / 质检与放行</title>
+          <rect x="662.5" y="242" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="662.5" y="242" width="165" height="58" rx="6" class="c-security" data-animate="node" style="--step:7" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(668.5 248) scale(0.6875)">
+            <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
+            <path d="m5.8 8 1.5 1.5 3-3"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="745" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">出口硬门 22</text>
+          <text data-detail="context" x="745" y="279" class="t-muted" font-size="7" text-anchor="middle">exit 0/1 · 返工链重扫</text>
+        </g>
+
+        <g id="node-pkg" data-node-id="pkg" data-node-label="data-package" tabindex="0" role="button" aria-label="聚焦data-package，kps + questions + 页图, 05 / 数据包与应用" aria-pressed="false" data-node-kind="database" data-node-sublabel="kps + questions + 页图" data-node-context="05 / 数据包与应用">
+          <title>data-package · kps + questions + 页图 · 05 / 数据包与应用</title>
+          <rect x="877.5" y="128" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="877.5" y="128" width="165" height="58" rx="6" class="c-database" data-animate="node" style="--step:8" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(883.5 134) scale(0.6875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="960" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">数据装配</text>
-          <text data-detail="context" x="960" y="165" class="t-muted" font-size="7" text-anchor="middle">sha256 manifest</text>
+          <text data-node-label="" data-detail-anchor="" x="960" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">data-package</text>
+          <text data-detail="context" x="960" y="165" class="t-muted" font-size="7" text-anchor="middle">kps + questions + 页图</text>
         </g>
 
-        <g id="node-sqlite" data-node-id="sqlite" data-node-label="SQLite 本地库" tabindex="0" role="button" aria-label="聚焦SQLite 本地库，幂等导入 快照, 05 / 装配与学习端" aria-pressed="false" data-node-kind="database" data-node-sublabel="幂等导入 快照" data-node-context="05 / 装配与学习端">
-          <title>SQLite 本地库 · 幂等导入 快照 · 05 / 装配与学习端</title>
-          <rect x="904" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="904" y="242" width="112" height="58" rx="6" class="c-database" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(910 248) scale(0.6875)">
-            <ellipse cx="8" cy="4" rx="5" ry="2"/>
-            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
-          </g>
-          <text data-node-label="" data-detail-anchor="" x="962" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">SQLite 本地库</text>
-          <text data-detail="context" x="960" y="279" class="t-muted" font-size="7" text-anchor="middle">幂等导入 快照</text>
-        </g>
-
-        <g id="node-fsrs" data-node-id="fsrs" data-node-label="FSRS 复习引擎" tabindex="0" role="button" aria-label="聚焦FSRS 复习引擎，90 天仿真校准, 05 / 装配与学习端" aria-pressed="false" data-node-kind="backend" data-node-sublabel="90 天仿真校准" data-node-context="05 / 装配与学习端">
-          <title>FSRS 复习引擎 · 90 天仿真校准 · 05 / 装配与学习端</title>
-          <rect x="904" y="356" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="904" y="356" width="112" height="58" rx="6" class="c-backend" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(910 362) scale(0.6875)">
-            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
-          </g>
-          <text data-node-label="" data-detail-anchor="" x="962" y="377" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">FSRS 复习引擎</text>
-          <text data-detail="context" x="960" y="393" class="t-muted" font-size="7" text-anchor="middle">90 天仿真校准</text>
-        </g>
-
-        <g id="node-ui" data-node-id="ui" data-node-label="Tauri 2 桌面端" tabindex="0" role="button" aria-label="聚焦Tauri 2 桌面端，React 19 · 8 页面, 05 / 装配与学习端" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="React 19 · 8 页面" data-node-context="05 / 装配与学习端">
-          <title>Tauri 2 桌面端 · React 19 · 8 页面 · 05 / 装配与学习端</title>
-          <rect x="904" y="470" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="904" y="470" width="112" height="58" rx="6" class="c-frontend" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(910 476) scale(0.6875)">
+        <g id="node-app" data-node-id="app" data-node-label="Tauri 2 离线应用" tabindex="0" role="button" aria-label="聚焦Tauri 2 离线应用，React 19 · ts-fsrs, 05 / 数据包与应用" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="React 19 · ts-fsrs" data-node-context="05 / 数据包与应用">
+          <title>Tauri 2 离线应用 · React 19 · ts-fsrs · 05 / 数据包与应用</title>
+          <rect x="877.5" y="242" width="165" height="58" rx="6" class="c-mask"/>
+          <rect x="877.5" y="242" width="165" height="58" rx="6" class="c-frontend" data-animate="node" style="--step:9" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(883.5 248) scale(0.6875)">
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="965" y="491" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">Tauri 2 桌面端</text>
-          <text data-detail="context" x="960" y="507" class="t-muted" font-size="7" text-anchor="middle">React 19 · 8 页面</text>
+          <text data-node-label="" data-detail-anchor="" x="960" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">Tauri 2 离线应用</text>
+          <text data-detail="context" x="960" y="279" class="t-muted" font-size="7" text-anchor="middle">React 19 · ts-fsrs</text>
         </g>
 
         <!-- Flow labels -->
-        <g data-detail="context" data-edge-from="pdfs" data-edge-to="render" data-edge-label="页级切分" data-edge-key="0" data-edge-id="page-split">
-          <rect x="181.9" y="250" width="51.2" height="27" rx="4" class="c-mask"/>
-          <text x="207.5" y="261" class="t-edge-emphasis" font-size="8" text-anchor="middle">页级切分</text>
-        <text data-detail="fine" x="207.5" y="272" class="t-dim" font-size="7" text-anchor="middle">600 页</text>
+        <g data-detail="context" data-edge-from="pdf" data-edge-to="render" data-edge-label="600 页" data-edge-key="0" data-edge-id="pdf-render">
+          <rect x="172.75" y="136" width="61" height="27" rx="4" class="c-mask"/>
+          <text x="203.25" y="147" class="t-edge-default" font-size="8" text-anchor="middle">600 页</text>
+        <text data-detail="fine" x="203.25" y="158" class="t-dim" font-size="7" text-anchor="middle">确定性脚本</text>
         </g>
-        <g data-detail="context" data-edge-from="render" data-edge-to="ai_extract" data-edge-label="页图 + 文本层" data-edge-key="1" data-edge-id="page-assets">
-          <rect x="384.65" y="250" width="75.7" height="27" rx="4" class="c-mask"/>
-          <text x="422.5" y="261" class="t-edge-emphasis" font-size="8" text-anchor="middle">页图 + 文本层</text>
-        <text data-detail="fine" x="422.5" y="272" class="t-dim" font-size="7" text-anchor="middle">双通道</text>
+        <g data-detail="context" data-edge-from="render" data-edge-to="vlm" data-edge-label="页图" data-edge-key="1" data-edge-id="render-vlm">
+          <rect x="289.4" y="190" width="51.2" height="27" rx="4" class="c-mask"/>
+          <text x="315" y="201" class="t-edge-default" font-size="8" text-anchor="middle">页图</text>
+        <text data-detail="fine" x="315" y="212" class="t-dim" font-size="7" text-anchor="middle">webp q80</text>
         </g>
-        <g data-detail="context" data-edge-from="ai_extract" data-edge-to="clean" data-edge-label="知识点树草稿" data-edge-key="2" data-edge-id="kp-draft">
-          <rect x="602.1" y="193" width="70.8" height="27" rx="4" class="c-mask"/>
-          <text x="637.5" y="204" class="t-edge-default" font-size="8" text-anchor="middle">知识点树草稿</text>
-        <text data-detail="fine" x="637.5" y="215" class="t-dim" font-size="7" text-anchor="middle">2844 条</text>
+        <g data-detail="context" data-edge-from="vlm" data-edge-to="merge" data-edge-label="逐页 Markdown" data-edge-key="2" data-edge-id="vlm-merge">
+          <rect x="384.65" y="193" width="75.7" height="27" rx="4" class="c-mask"/>
+          <text x="422.5" y="204" class="t-edge-default" font-size="8" text-anchor="middle">逐页 Markdown</text>
+        <text data-detail="fine" x="422.5" y="215" class="t-dim" font-size="7" text-anchor="middle">手写约定标注</text>
         </g>
-        <g data-detail="context" data-edge-from="clean" data-edge-to="gen_quiz" data-edge-label="清洗后知识点" data-edge-key="3" data-edge-id="quiz-req">
-          <rect x="704.7" y="190" width="80.6" height="27" rx="4" class="c-mask"/>
-          <text x="745" y="201" class="t-edge-default" font-size="8" text-anchor="middle">清洗后知识点</text>
-        <text data-detail="fine" x="745" y="212" class="t-dim" font-size="7" text-anchor="middle">去重 3086→2844</text>
+        <g data-detail="context" data-edge-from="merge" data-edge-to="kp" data-edge-label="结构化 parts" data-edge-key="3" data-edge-id="merge-kp">
+          <rect x="494.6" y="190" width="70.8" height="27" rx="4" class="c-mask"/>
+          <text x="530" y="201" class="t-edge-default" font-size="8" text-anchor="middle">结构化 parts</text>
+        <text data-detail="fine" x="530" y="212" class="t-dim" font-size="7" text-anchor="middle">LLM 产出装配</text>
         </g>
-        <g data-detail="context" data-edge-from="gen_quiz" data-edge-to="package" data-edge-label="4856 题" data-edge-key="4" data-edge-id="quiz-out">
-          <rect x="822" y="250" width="61" height="27" rx="4" class="c-mask"/>
-          <text x="852.5" y="261" class="t-edge-emphasis" font-size="8" text-anchor="middle">4856 题</text>
-        <text data-detail="fine" x="852.5" y="272" class="t-dim" font-size="7" text-anchor="middle">三字段质检</text>
+        <g data-detail="context" data-edge-from="kp" data-edge-to="gen" data-edge-label="KP 上下文" data-edge-key="4" data-edge-id="kp-gen">
+          <rect x="501.95" y="304" width="56.1" height="27" rx="4" class="c-mask"/>
+          <text x="530" y="315" class="t-edge-default" font-size="8" text-anchor="middle">KP 上下文</text>
+        <text data-detail="fine" x="530" y="326" class="t-dim" font-size="7" text-anchor="middle">出题依据</text>
         </g>
-        <g data-detail="context" data-edge-from="package" data-edge-to="sqlite" data-edge-label="校验导入" data-edge-key="5" data-edge-id="data-package">
-          <rect x="927.05" y="190" width="65.9" height="27" rx="4" class="c-mask"/>
-          <text x="960" y="201" class="t-edge-emphasis" font-size="8" text-anchor="middle">校验导入</text>
-        <text data-detail="fine" x="960" y="212" class="t-dim" font-size="7" text-anchor="middle">sha256 清单</text>
+        <g data-detail="context" data-edge-from="gen" data-edge-to="verify" data-edge-label="题面 + cited_anchor" data-edge-key="5" data-edge-id="gen-verify">
+          <rect x="584.95" y="203" width="105.1" height="27" rx="4" class="c-mask"/>
+          <text x="637.5" y="214" class="t-edge-default" font-size="8" text-anchor="middle">题面 + cited_anchor</text>
+        <text data-detail="fine" x="637.5" y="225" class="t-dim" font-size="7" text-anchor="middle">带锚点出题</text>
         </g>
-        <g data-detail="context" data-edge-from="sqlite" data-edge-to="fsrs" data-edge-label="学习记录" data-edge-key="6" data-edge-id="study-log">
-          <rect x="934.4" y="304" width="51.2" height="27" rx="4" class="c-mask"/>
-          <text x="960" y="315" class="t-edge-dashed" font-size="8" text-anchor="middle">学习记录</text>
-        <text data-detail="fine" x="960" y="326" class="t-dim" font-size="7" text-anchor="middle">本地</text>
+        <g data-detail="context" data-edge-from="verify" data-edge-to="gate" data-edge-label="active 4,763 题" data-edge-key="6" data-edge-id="verify-gate">
+          <rect x="702.25" y="190" width="85.5" height="27" rx="4" class="c-mask"/>
+          <text x="745" y="201" class="t-edge-default" font-size="8" text-anchor="middle">active 4,763 题</text>
+        <text data-detail="fine" x="745" y="212" class="t-dim" font-size="7" text-anchor="middle">状态机放行</text>
         </g>
-        <g data-detail="context" data-edge-from="fsrs" data-edge-to="ui" data-edge-label="调度出题" data-edge-key="7" data-edge-id="schedule">
-          <rect x="934.4" y="418" width="51.2" height="27" rx="4" class="c-mask"/>
-          <text x="960" y="429" class="t-edge-default" font-size="8" text-anchor="middle">调度出题</text>
-        <text data-detail="fine" x="960" y="440" class="t-dim" font-size="7" text-anchor="middle">间隔复习</text>
+        <g data-detail="context" data-edge-from="gate" data-edge-to="pkg" data-edge-label="exit 0 放行" data-edge-key="7" data-edge-id="gate-pkg">
+          <rect x="819.55" y="193" width="65.9" height="27" rx="4" class="c-mask"/>
+          <text x="852.5" y="204" class="t-edge-default" font-size="8" text-anchor="middle">exit 0 放行</text>
+        <text data-detail="fine" x="852.5" y="215" class="t-dim" font-size="7" text-anchor="middle">硬门导出</text>
+        </g>
+        <g data-detail="context" data-edge-from="pkg" data-edge-to="app" data-edge-label="打包内嵌 · 首启导入" data-edge-key="8" data-edge-id="pkg-app">
+          <rect x="902.55" y="190" width="114.9" height="27" rx="4" class="c-mask"/>
+          <text x="960" y="201" class="t-edge-emphasis" font-size="8" text-anchor="middle">打包内嵌 · 首启导入</text>
+        <text data-detail="fine" x="960" y="212" class="t-dim" font-size="7" text-anchor="middle">manifest 变化自动重导</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="" data-legend-bridge="">
-          <text x="40" y="638" class="t-primary" font-size="12" font-weight="650">图例</text>
-          <g data-legend-semantic-kind="emphasis" data-legend-x="40" data-legend-baseline="658" data-legend-width="83">
-            <path d="M 40 655 L 74 655" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-            <text x="83" y="658" class="t-muted" font-size="10" font-weight="500">主要数据</text>
+          <text x="40" y="640" class="t-primary" font-size="12" font-weight="650">图例</text>
+          <g data-legend-semantic-kind="emphasis" data-legend-x="40" data-legend-baseline="660" data-legend-width="83">
+            <path d="M 40 657 L 74 657" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+            <text x="83" y="660" class="t-muted" font-size="10" font-weight="500">主要数据</text>
           </g>
-          <g data-legend-semantic-kind="dashed" data-legend-x="145" data-legend-baseline="658" data-legend-width="93">
-            <path d="M 145 655 L 179 655" class="a-dashed" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
-            <text x="188" y="658" class="t-muted" font-size="10" font-weight="500">异步批处理</text>
+          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="数据存储" data-legend-x="145" data-legend-baseline="660" data-legend-width="83">
+            <rect x="145" y="652" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
+            <text x="167" y="660" class="t-muted" font-size="10" font-weight="500">数据存储</text>
           </g>
-          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="数据存储" data-legend-x="260" data-legend-baseline="658" data-legend-width="83">
-            <rect x="260" y="650" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
-            <text x="282" y="658" class="t-muted" font-size="10" font-weight="500">数据存储</text>
-          </g>
-          <g data-legend-semantic-kind="default" data-legend-x="365" data-legend-baseline="658" data-legend-width="73">
-            <path d="M 365 655 L 399 655" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-            <text x="408" y="658" class="t-muted" font-size="10" font-weight="500">数据流</text>
+          <g data-legend-semantic-kind="default" data-legend-x="250" data-legend-baseline="660" data-legend-width="73">
+            <path d="M 250 657 L 284 657" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+            <text x="293" y="660" class="t-muted" font-size="10" font-weight="500">数据流</text>
           </g>
         </g>
       </svg>
@@ -5385,36 +5401,48 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <div class="card">
         <div class="card-header">
           <div class="card-dot cyan"></div>
-          <h3>数据规模</h3>
+          <h3>幂等状态机</h3>
         </div>
         <ul>
-          <li>600 页 PDF → 2844 知识点 + 4856 题</li>
-          <li>9 册 / 409 节 / 600 张页图</li>
-          <li>29 个幂等管线脚本</li>
+          <li>state/pages_status.json 逐页状态落盘，中断后重跑同命令即续</li>
+          <li>29 个脚本全部确定性后处理，可无限重跑，LLM 失败只损当页</li>
+          <li>返工链 13-28 幂等改写 kps / questions，数据包重导按 id upsert 不碰学习进度</li>
         </ul>
       </div>
 
       <div class="card">
         <div class="card-header">
           <div class="card-dot emerald"></div>
-          <h3>质量工序</h3>
+          <h3>三道质检工序</h3>
         </div>
         <ul>
-          <li>出题三工序：锚点核验 + 盲答 + 审题</li>
-          <li>广告残留 821→0 · 元题目 104→0</li>
-          <li>Vitest 47 项 + 21 帧视觉回归门</li>
+          <li>锚点核验：cited_anchor 归一化后必须是 KP 原文子串</li>
+          <li>盲答校验：剥答案后独立作答再比对</li>
+          <li>独立审题：50 题一片，pass 才置 active——题库状态机可审计</li>
         </ul>
       </div>
 
       <div class="card">
         <div class="card-header">
-          <div class="card-dot rose"></div>
-          <h3>学习闭环</h3>
+          <div class="card-dot amber"></div>
+          <h3>复习引擎</h3>
         </div>
         <ul>
-          <li>FSRS 间隔复习，考前与追赶模式</li>
-          <li>错题五因归类，1→2→4→7→10 天毕业制</li>
-          <li>每日 VACUUM 快照滚动 14 份</li>
+          <li>ts-fsrs 三队列调度：重练 30 / 到期 200 / 新卡 20 每天</li>
+          <li>保留率 0.90（考前 0.93-0.95），90 天仿真校准</li>
+          <li>错因五选一回拉复习卡；组卷分层抽样（薄弱 40%）</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-dot violet"></div>
+          <h3>规模</h3>
+        </div>
+        <ul>
+          <li>2,844 知识点 / 321 节 · 4,856 题（active 4,763）</li>
+          <li>47 个 vitest 用例 · 21 帧视觉回归 md5 全异断言</li>
+          <li>Rust 侧仅 170 行：单连接事务根治 database is locked</li>
         </ul>
       </div>
     </div>
@@ -5632,7 +5660,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         if (fromUrl) return fromUrl;
         var saved = readStored();
         if (saved === 'light' || saved === 'dark') return saved;
-        return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        return 'dark';
       }
 
       function apply(theme) {
@@ -5650,8 +5678,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       apply(resolveInitial());
       btn.addEventListener('click', toggle);
 
-      // Follow live OS theme changes while the user has no explicit preference.
-      try {
+      // Live OS theme sync disabled: this site pins dark as the default.
+      if (false) try {
         var media = window.matchMedia('(prefers-color-scheme: light)');
         var onChange = function (e) {
           var saved = readStored();
